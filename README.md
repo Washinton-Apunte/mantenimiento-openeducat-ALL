@@ -1,115 +1,91 @@
-# OpenEduCat Community Edition 🎓
+# Práctica de mantenimiento: OpenEduCat 19.0 (Grupo ALL)
 
-[![License: LGPL v3](https://img.shields.io/badge/License-LGPL%20v3-blue.svg)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/openeducat/openeducat_erp.svg)](https://github.com/openeducat/openeducat_erp/stargazers)
+Universidad Técnica Estatal de Quevedo, Facultad de Ciencias de la Computación, carrera de Ingeniería en Software.
 
-## Introduction 🚀
+Práctica: Análisis de un sistema heredado: identificación de necesidades de mantenimiento.
 
-OpenEduCat is a powerful, feature-rich **Open Source Educational ERP** designed to streamline academic and administrative processes in educational institutions. Whether you’re managing admissions, academics, finance, or human resources, OpenEduCat provides an integrated platform that empowers your institution with flexibility and innovation. Join our community to transform education management and embrace the future of learning! 🌟
+Grupo ALL: Washington Apunte, Stefany Loor (líder) y Jordan Loor.
 
----
+## Sistema analizado
 
-## Table of Contents
-- [Features 🚀📚](#features-)
-- [Demo & Live Links 🌐](#demo--live-links-)
-- [Installation](#installation)
-- [Documentation 📖](#documentation-)
-- [Community & Support 🤝](#community--support-)
-- [Roadmap 🗺️](#roadmap-)
-- [License 📄](#license-)
-- [Contact 📞](#contact-)
+OpenEduCat es un sistema de gestión educativa de código abierto desarrollado por OpenEduCat Inc. Funciona como un conjunto de módulos sobre Odoo y administra los procesos académicos y administrativos de una institución educativa.
 
----
+- Edición: Community, rama estable 19.0, tomada del repositorio oficial: https://github.com/openeducat/openeducat_erp
+- Versión analizada: commit `0c4fe108`, marcado con la etiqueta `version-analizada`. Los commits posteriores de este repositorio solo agregan archivos de la práctica; el código del sistema no se modifica.
+- Licencia: LGPL-3.0. Los derechos de autor del sistema son de OpenEduCat Inc. (archivo `LICENSE`).
 
-## Features 🚀📚
+## Módulos del sistema
 
-OpenEduCat offers a comprehensive suite of features tailored for modern educational institutions:
+| Módulo | Función |
+|---|---|
+| `openeducat_core` | Estudiantes, docentes, cursos, grupos y materias |
+| `openeducat_admission` | Admisiones |
+| `openeducat_fees` | Pensiones |
+| `openeducat_assignment` | Tareas |
+| `openeducat_attendance` | Asistencia |
+| `openeducat_timetable` | Horarios |
+| `openeducat_classroom` | Aulas |
+| `openeducat_facility` | Instalaciones |
+| `openeducat_library` | Biblioteca |
+| `openeducat_activity` | Actividades |
+| `openeducat_parent` | Padres de familia |
+| `openeducat_exam` | Exámenes y calificaciones |
+| `openeducat_erp` | Instala los doce módulos anteriores |
+| `theme_web_openeducat` | Tema del sitio web |
 
-- **Admissions & Registration** 🎟️: Simplify enrollment and registration processes.
-- **Student Information Management** 👨‍🎓👩‍🎓: Manage student profiles, academic history, and personal details.
-- **Course & Batch Management** 📚: Organize courses, batches, and scheduling with ease.
-- **Examination Management** 📝: Streamline exam scheduling, evaluation, and result processing.
-- **Fee & Finance Management** 💰: Automate fee collection, invoicing, and financial reporting.
-- **Attendance & Timetable** ⏰: Keep track of attendance and manage class schedules efficiently.
-- **Library Management** 📖: Handle book lending, cataloging, and member management.
-- **Transport & Hostel Management** 🚍🏠: Oversee transportation logistics and hostel accommodations.
-- **Communication Tools** 📢: Enhance collaboration with integrated messaging and notifications.
-- **Reporting & Analytics** 📊: Generate insightful reports for data-driven decision-making.
-- **HR & Payroll Management** 👥: Manage staff records, payroll, and performance reviews.
-- **Customizable & Modular** 🔧: Adapt or extend modules to meet your institution’s unique needs.
-- **Secure & Scalable** 🔒: Robust security features ensure your data is protected while scaling with your growth.
+## Requisitos
 
-For a full list of features, please visit our [Features Page](https://openeducat.org/features) 😊
+- Docker Desktop en Windows o macOS, o Docker Engine con Docker Compose en Linux.
+- Git.
+- Unos 4 GB de RAM libres y 5 GB de disco para las imágenes y la base de datos.
 
----
+## Cómo levantar el sistema completo
 
-## Demo & Live Links 🌐
+Este repositorio contiene los módulos de OpenEduCat. El archivo `docker-compose.yml` agrega el servidor Odoo 19 Community (imagen oficial) y PostgreSQL 16, de modo que el sistema queda completo y funcionando.
 
-Experience OpenEduCat firsthand:
-- **Online Demo**: [Try our live demo](https://openeducat.org/demo) 🎥
-- **Official Website**: [Visit OpenEduCat.org](https://openeducat.org) 🌟
-- **Community Meetings & Webinars**:
-  - [Join our next community meeting](https://openeducat.org/meeting) 🤝
-  - [Register for upcoming webinars](https://webinars.openeducat.org/events) 🎤
+1. Clonar el repositorio y entrar en la carpeta:
 
----
+   ```
+   git clone https://github.com/Washinton-Apunte/mantenimiento-openeducat-ALL.git
+   cd mantenimiento-openeducat-ALL
+   ```
 
-## Installation 🛠️
+2. Levantar los contenedores y comprobar que los dos estén en ejecución:
 
-- Follow these steps to set up OpenEduCat Community Edition (https://doc.openeducat.org/administration/install.html)
+   ```
+   docker compose up -d
+   docker compose ps
+   ```
 
----
+3. Abrir http://localhost:8069 y crear la base de datos. Esta pantalla de Odoo aparece en inglés; entre paréntesis va el nombre de cada campo:
+   - Contraseña maestra (Master Password): guardar la que propone el formulario, fuera del repositorio.
+   - Nombre de la base (Database Name): `openeducat`.
+   - Correo y contraseña del administrador (Email y Password): los define cada persona y no se suben al repositorio.
+   - Idioma (Language): Español (EC). País (Country): Ecuador.
+   - Datos de demostración (Demo data): marcar la casilla, para tener datos de ejemplo.
 
-## Documentation 📖
+4. Activar el modo de desarrollador: Ajustes, Activar el modo de desarrollador.
 
-Learn more about OpenEduCat:
-- **Documentation Portal**: [OpenEduCat Documentation](https://doc.openeducat.org/)
-- **User Guides**: Comprehensive guides to help you master the system quickly.
+5. Instalar OpenEduCat: Aplicaciones, Actualizar lista de aplicaciones, buscar OpenEduCat ERP y pulsar Activar. Este módulo instala los doce módulos funcionales.
 
----
+6. Comprobar que aparecen los menús de OpenEduCat.
 
-## Community & Support 🤝
+## Detener o reiniciar
 
-Join our active and vibrant community:
-- **Discussion Forum**: [OpenEduCat Forum](https://openeducat.org/forum)
-- **Issue Tracker**: Report bugs and request features on [GitHub Issues](https://github.com/openeducat/openeducat_erp/issues)
-- **Community Chat**: Connect with peers on our [Community Chat](https://community.openeducat.org)
-- **Social Media**:
-  - LinkedIN: [@OpenEduCat Company Page](https://www.linkedin.com/company/openeducat-inc/)
-  - Instagram: [@OpenEduCat Profile](https://www.instagram.com/openeducat)
-  - Twitter: [@OpenEduCat](https://twitter.com/openeducat)
-  - Facebook: [OpenEduCat Facebook Page](https://facebook.com/openeducat)
+- Detener sin perder datos: `docker compose stop`
+- Volver a iniciar: `docker compose start`
+- Borrar contenedores y datos para empezar de cero: `docker compose down -v`
 
----
+## Estructura del repositorio
 
-## Roadmap 🗺️
+- Carpetas `openeducat_*` y `theme_web_openeducat`: módulos del sistema analizado.
+- `docker-compose.yml`: entorno de ejecución.
+- `cfg_run_pylint.cfg` y `cfg_run_flake8.cfg`: configuración de análisis estático incluida por OpenEduCat.
+- `practica/`: evidencias y reportes de la práctica, que se agregan durante el trabajo.
 
-We’re continuously evolving! Here’s a glimpse of what’s coming:
-- **Enhanced Mobile Experience** 📱: Optimizing for a seamless mobile interface.
-- **New Modules** 🆕: Introducing additional modules based on community feedback.
-- **Performance Optimization** ⚡: Continuous improvements for faster and smoother operations.
-- **Extended Integrations** 🔗: More integrations with popular third-party services.
-- **User Experience Enhancements** 🎨: Regular UI/UX updates to make navigation even easier.
+## Enlaces oficiales de OpenEduCat
 
-Stay tuned for future updates and contribute to shaping our roadmap!
-
----
-
-## License 📄
-
-OpenEduCat is distributed under the **LGPL-3.0 License**. See the [LICENSE](LICENSE) file for more details.
-
----
-
-## Contact 📞
-
-Have questions or need support? Get in touch:
-- **Email**: [support@openeducat.org](mailto:support@openeducat.org)
-- **Forum**: [OpenEduCat Forum](https://openeducat.org/forum)
-- **Twitter**: [@OpenEduCat](https://twitter.com/openeducat)
-
----
-
-Thank you for choosing **OpenEduCat** – empowering educational institutions with open source technology. We appreciate your support and look forward to your contributions! 🙌
-
-*Happy Learning & Coding! 💻🎉*
+- Sitio web: https://openeducat.org
+- Documentación: https://doc.openeducat.org/
+- Guía de instalación oficial: https://doc.openeducat.org/administration/install.html
+- Reporte de errores: https://github.com/openeducat/openeducat_erp/issues

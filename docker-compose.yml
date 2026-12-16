@@ -1,0 +1,31 @@
+# Entorno completo de OpenEduCat 19.0 para la practica de mantenimiento (Grupo ALL).
+# Odoo 19 Community (imagen oficial) + PostgreSQL 16 + los modulos de OpenEduCat de este repositorio.
+# Las credenciales de la base de datos son solo para uso local dentro de los contenedores.
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_USER: odoo
+      POSTGRES_PASSWORD: odoo
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  odoo:
+    # Etiqueta con fecha fijada por el grupo, para que los tres integrantes usen la misma imagen.
+    image: odoo:19.0-20261215
+    depends_on:
+      - db
+    ports:
+      - "8069:8069"
+    volumes:
+      - odoo-data:/var/lib/odoo
+      # Los modulos se montan en solo lectura: el codigo analizado no se modifica.
+      - ./:/mnt/extra-addons:ro
+    restart: unless-stopped
+
+volumes:
+  db-data:
+  odoo-data:
