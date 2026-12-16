@@ -19,7 +19,8 @@ services:
     depends_on:
       - db
     ports:
-      - "8069:8069"
+        # Solo se puede abrir desde este mismo computador.
+      - "127.0.0.1:8069:8069"
     volumes:
       - odoo-data:/var/lib/odoo
       # Los modulos se montan en solo lectura: el codigo analizado no se modifica.
