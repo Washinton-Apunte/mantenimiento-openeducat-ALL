@@ -43,32 +43,36 @@ OpenEduCat es un sistema de gestión educativa de código abierto desarrollado p
 
 Este repositorio contiene los módulos de OpenEduCat. El archivo `docker-compose.yml` agrega el servidor Odoo 19 Community (imagen oficial) y PostgreSQL 16, de modo que el sistema queda completo y funcionando.
 
-1. Clonar el repositorio y entrar en la carpeta:
+1. Abrir una terminal en la carpeta donde se guardará el proyecto. En Windows conviene usar PowerShell sin permisos de administrador y ubicarse en Documentos con `cd $HOME\Documents`. Después, clonar el repositorio y entrar en la carpeta:
 
    ```
    git clone https://github.com/Washinton-Apunte/mantenimiento-openeducat-ALL.git
    cd mantenimiento-openeducat-ALL
    ```
 
-2. Levantar los contenedores y comprobar que los dos estén en ejecución:
+2. Con Docker en ejecución (en Windows, con Docker Desktop abierto), levantar los contenedores y comprobar que los dos estén en ejecución:
 
    ```
    docker compose up -d
    docker compose ps
    ```
 
-3. Abrir http://localhost:8069 y crear la base de datos. Esta pantalla de Odoo aparece en inglés; entre paréntesis va el nombre de cada campo:
+   La primera vez se descargan más de 800 MB de imágenes y, con una conexión lenta, puede tardar más de 20 minutos. Odoo solo se puede abrir desde el mismo computador, por el puerto 8069, así que cada integrante trabaja con su propia base de datos.
+
+3. Abrir http://localhost:8069 y crear la base de datos. Si no abre, usar http://127.0.0.1:8069. Esta pantalla de Odoo aparece en inglés; entre paréntesis va el nombre de cada campo:
    - Contraseña maestra (Master Password): guardar la que propone el formulario, fuera del repositorio.
    - Nombre de la base (Database Name): `openeducat`.
    - Correo y contraseña del administrador (Email y Password): los define cada persona y no se suben al repositorio.
    - Idioma (Language): Español (EC). País (Country): Ecuador.
    - Datos de demostración (Demo data): marcar la casilla, para tener datos de ejemplo.
 
-4. Activar el modo de desarrollador: Ajustes, Activar el modo de desarrollador.
+   Estas contraseñas no deben aparecer en las capturas del informe.
 
-5. Instalar OpenEduCat: Aplicaciones, Actualizar lista de aplicaciones, buscar OpenEduCat ERP y pulsar Activar. Este módulo instala los doce módulos funcionales.
+4. Instalar OpenEduCat. Al crear la base, Odoo abre Aplicaciones, donde ya aparecen los módulos de OpenEduCat. Pulsar Activar en OpenEduCat ERP. Este módulo instala los doce módulos funcionales y las aplicaciones de Odoo que necesitan: Empleados, Sitio web, Contactos y Facturación. La instalación tarda unos minutos y no hay que recargar la página mientras dice Cargando. Los botones Actualizar de otras aplicaciones son de la edición Enterprise, que es de pago, y no se usan.
 
-6. Comprobar que aparecen los menús de OpenEduCat.
+5. Al terminar se abre el asistente del sitio web. Pulsar Omitir y empezar desde cero, abajo a la derecha; el sitio web no hace falta para la práctica.
+
+6. Abrir el menú de la cuadrícula, arriba a la izquierda, y comprobar que aparecen SIS, Estudiantes, Admisiones, Horario, Asistencia a clases, Asignaciones, Exámenes y Biblioteca. En Estudiantes deben salir 25 estudiantes de prueba.
 
 ## Detener o reiniciar
 
