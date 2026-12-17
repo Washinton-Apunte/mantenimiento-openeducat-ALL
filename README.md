@@ -4,7 +4,7 @@ Universidad Técnica Estatal de Quevedo, Facultad de Ciencias de la Computación
 
 Práctica: Análisis de un sistema heredado: identificación de necesidades de mantenimiento.
 
-Grupo ALL: Washington Apunte, Stefany Loor (líder) y Jordan Loor.
+Grupo ALL: Washington Apunte, Stefany Loor (líder), Jordan Loor y Justin Cruz.
 
 ## Sistema analizado
 
