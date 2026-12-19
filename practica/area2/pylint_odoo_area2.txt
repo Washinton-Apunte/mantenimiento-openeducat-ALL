@@ -1,0 +1,246 @@
+************* Module openeducat_timetable.__manifest__
+openeducat_timetable/__manifest__.py:28: [C8101(manifest-required-author)] One of the following authors must be present in manifest: 'Odoo Community Association (OCA)'
+openeducat_timetable/__manifest__.py:55: [C8116(manifest-superfluous-key)] Manifest superfluous key "installable". It is the same as the default value: True. Better remove it
+openeducat_timetable/__manifest__.py:56: [C8116(manifest-superfluous-key)] Manifest superfluous key "auto_install". It is the same as the default value: False. Better remove it
+************* Module openeducat_timetable.models.res_config_setting
+openeducat_timetable/models/res_config_setting.py:30: [W8110(missing-return)] Missing `return` (`super` is used) in method set_values.
+************* Module openeducat_timetable.models.timetable
+openeducat_timetable/models/timetable.py:32: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/models/timetable.py:33: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/models/timetable.py:40: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/models/timetable.py:42: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/models/timetable.py:45: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/models/timetable.py:47: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/models/timetable.py:49: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/models/timetable.py:67: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/models/timetable.py:70: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/models/timetable.py:240: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/models/timetable.py:314: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/models/timetable.py:320: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/models/timetable.py:329: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/models/timetable.py:335: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/models/timetable.py:586: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/models/timetable.py:589: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/models/timetable.py:595: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/models/timetable.py:612: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_timetable.models.timing
+openeducat_timetable/models/timing.py:29: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/models/timing.py:34: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/models/timing.py:37: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/models/timing.py:40: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+************* Module openeducat_timetable.report.timetable_report_student
+openeducat_timetable/report/timetable_report_student.py:60: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/report/timetable_report_student.py:61: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/report/timetable_report_student.py:62: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/report/timetable_report_student.py:63: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/report/timetable_report_student.py:64: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/report/timetable_report_student.py:65: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/report/timetable_report_student.py:66: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_timetable.report.timetable_report_teacher
+openeducat_timetable/report/timetable_report_teacher.py:66: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/report/timetable_report_teacher.py:67: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/report/timetable_report_teacher.py:68: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/report/timetable_report_teacher.py:69: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/report/timetable_report_teacher.py:70: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/report/timetable_report_teacher.py:71: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/report/timetable_report_teacher.py:72: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_timetable.wizard.generate_timetable
+openeducat_timetable/wizard/generate_timetable.py:35: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/wizard/generate_timetable.py:36: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/wizard/generate_timetable.py:37: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/wizard/generate_timetable.py:60: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/wizard/generate_timetable.py:62: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/wizard/generate_timetable.py:70: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/wizard/generate_timetable.py:143: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/wizard/generate_timetable.py:144: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/wizard/generate_timetable.py:145: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/wizard/generate_timetable.py:148: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/wizard/generate_timetable.py:149: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+************* Module openeducat_timetable.wizard.time_table_report
+openeducat_timetable/wizard/time_table_report.py:35: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/wizard/time_table_report.py:36: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/wizard/time_table_report.py:37: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/wizard/time_table_report.py:38: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/wizard/time_table_report.py:43: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_timetable/wizard/time_table_report.py:54: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_timetable/wizard/time_table_report.py:57: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_attendance.__manifest__
+openeducat_attendance/__manifest__.py:29: [C8101(manifest-required-author)] One of the following authors must be present in manifest: 'Odoo Community Association (OCA)'
+openeducat_attendance/__manifest__.py:23: [C8106(manifest-version-format)] Wrong Version Format "19.0.1.0" in manifest file. Regex to match: "(19\.0)\.\d+\.\d+\.\d+$"
+openeducat_attendance/__manifest__.py:56: [C8116(manifest-superfluous-key)] Manifest superfluous key "installable". It is the same as the default value: True. Better remove it
+openeducat_attendance/__manifest__.py:57: [C8116(manifest-superfluous-key)] Manifest superfluous key "auto_install". It is the same as the default value: False. Better remove it
+************* Module openeducat_attendance.models.attendance_line
+openeducat_attendance/models/attendance_line.py:35: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_line.py:37: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_line.py:42: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_line.py:51: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_line.py:58: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+************* Module openeducat_attendance.models.attendance_register
+openeducat_attendance/models/attendance_register.py:30: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_register.py:32: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_register.py:34: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_register.py:36: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_register.py:38: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+************* Module openeducat_attendance.models.attendance_sheet
+openeducat_attendance/models/attendance_sheet.py:30: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_sheet.py:31: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_sheet.py:40: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_sheet.py:44: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_sheet.py:46: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+************* Module openeducat_attendance.models.attendance_type
+openeducat_attendance/models/attendance_type.py:29: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_type.py:32: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_type.py:34: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_type.py:36: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_type.py:37: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/models/attendance_type.py:38: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+************* Module openeducat_attendance.wizards.student_attendance_wizard
+openeducat_attendance/wizards/student_attendance_wizard.py:29: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/wizards/student_attendance_wizard.py:31: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_attendance/wizards/student_attendance_wizard.py:41: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_assignment.__manifest__
+openeducat_assignment/__manifest__.py:29: [C8101(manifest-required-author)] One of the following authors must be present in manifest: 'Odoo Community Association (OCA)'
+openeducat_assignment/__manifest__.py:23: [C8106(manifest-version-format)] Wrong Version Format "19.0.1.0" in manifest file. Regex to match: "(19\.0)\.\d+\.\d+\.\d+$"
+openeducat_assignment/__manifest__.py:53: [C8116(manifest-superfluous-key)] Manifest superfluous key "installable". It is the same as the default value: True. Better remove it
+openeducat_assignment/__manifest__.py:54: [C8116(manifest-superfluous-key)] Manifest superfluous key "auto_install". It is the same as the default value: False. Better remove it
+************* Module openeducat_assignment.models.assignment
+openeducat_assignment/models/assignment.py:29: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment.py:30: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment.py:31: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment.py:32: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment.py:33: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment.py:35: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment.py:49: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment.py:50: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment.py:51: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment.py:56: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment.py:61: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment.py:63: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment.py:75: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_assignment/models/assignment.py:82: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_assignment.models.assignment_sub_line
+openeducat_assignment/models/assignment_sub_line.py:42: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment_sub_line.py:44: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment_sub_line.py:46: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment_sub_line.py:51: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment_sub_line.py:54: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment_sub_line.py:55: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment_sub_line.py:64: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment_sub_line.py:93: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_assignment/models/assignment_sub_line.py:99: [E8140(no-raise-unlink)] No exceptions should be raised inside unlink() functions
+openeducat_assignment/models/assignment_sub_line.py:100: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_assignment/models/assignment_sub_line.py:107: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_assignment/models/assignment_sub_line.py:113: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_assignment.models.assignment_type
+openeducat_assignment/models/assignment_type.py:17: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_assignment/models/assignment_type.py:18: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+************* Module openeducat_exam.__manifest__
+openeducat_exam/__manifest__.py:29: [C8101(manifest-required-author)] One of the following authors must be present in manifest: 'Odoo Community Association (OCA)'
+openeducat_exam/__manifest__.py:23: [C8106(manifest-version-format)] Wrong Version Format "19.0.1.0" in manifest file. Regex to match: "(19\.0)\.\d+\.\d+\.\d+$"
+openeducat_exam/__manifest__.py:68: [C8116(manifest-superfluous-key)] Manifest superfluous key "installable". It is the same as the default value: True. Better remove it
+openeducat_exam/__manifest__.py:69: [C8116(manifest-superfluous-key)] Manifest superfluous key "auto_install". It is the same as the default value: False. Better remove it
+************* Module openeducat_exam.models.exam
+openeducat_exam/models/exam.py:40: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam.py:41: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam.py:44: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam.py:45: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam.py:51: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam.py:52: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam.py:54: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam.py:57: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam.py:59: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam.py:69: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/models/exam.py:71: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/models/exam.py:95: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/models/exam.py:98: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/models/exam.py:104: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/models/exam.py:144: [W8301(translation-not-lazy)] Use lazy % or .format() or % formatting in odoo._ functions
+openeducat_exam/models/exam.py:144: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/models/exam.py:156: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/models/exam.py:164: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/models/exam.py:179: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/models/exam.py:195: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/models/exam.py:203: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_exam.models.exam_attendees
+openeducat_exam/models/exam_attendees.py:30: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_attendees.py:31: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_attendees.py:34: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_attendees.py:35: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_attendees.py:36: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_attendees.py:38: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_attendees.py:41: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_attendees.py:44: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_attendees.py:85: [W8301(translation-not-lazy)] Use lazy % or .format() or % formatting in odoo._ functions
+openeducat_exam/models/exam_attendees.py:85: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_exam.models.exam_room
+openeducat_exam/models/exam_room.py:29: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_room.py:30: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_room.py:38: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/models/exam_room.py:40: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_exam.models.exam_session
+openeducat_exam/models/exam_session.py:32: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_session.py:34: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_session.py:39: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_session.py:41: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_session.py:45: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_session.py:52: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_session.py:76: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_exam.models.exam_type
+openeducat_exam/models/exam_type.py:28: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/exam_type.py:29: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+************* Module openeducat_exam.models.grade_configuration
+openeducat_exam/models/grade_configuration.py:36: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/models/grade_configuration.py:39: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_exam.models.marksheet_line
+openeducat_exam/models/marksheet_line.py:35: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/marksheet_line.py:38: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/marksheet_line.py:41: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/marksheet_line.py:43: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/marksheet_line.py:46: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/marksheet_line.py:47: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/marksheet_line.py:57: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_exam.models.marksheet_register
+openeducat_exam/models/marksheet_register.py:30: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/marksheet_register.py:35: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/marksheet_register.py:38: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/marksheet_register.py:46: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/marksheet_register.py:54: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/marksheet_register.py:63: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_exam.models.result_line
+openeducat_exam/models/result_line.py:30: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/result_line.py:32: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/result_line.py:38: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/result_line.py:39: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/result_line.py:40: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/result_line.py:41: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/result_line.py:53: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_exam.models.result_template
+openeducat_exam/models/result_template.py:30: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/result_template.py:36: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/result_template.py:38: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/models/result_template.py:55: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/models/result_template.py:71: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+************* Module openeducat_exam.wizard.held_exam
+openeducat_exam/wizard/held_exam.py:28: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/wizard/held_exam.py:29: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/wizard/held_exam.py:30: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/wizard/held_exam.py:31: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+************* Module openeducat_exam.wizard.room_distribution
+openeducat_exam/wizard/room_distribution.py:51: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/wizard/room_distribution.py:52: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/wizard/room_distribution.py:53: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/wizard/room_distribution.py:54: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/wizard/room_distribution.py:55: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/wizard/room_distribution.py:56: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/wizard/room_distribution.py:58: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/wizard/room_distribution.py:61: [W8113(attribute-string-redundant)] The attribute string is redundant. String parameter equal to name of variable
+openeducat_exam/wizard/room_distribution.py:98: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/wizard/room_distribution.py:117: [W8301(translation-not-lazy)] Use lazy % or .format() or % formatting in odoo._ functions
+openeducat_exam/wizard/room_distribution.py:117: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/wizard/room_distribution.py:132: [W8301(translation-not-lazy)] Use lazy % or .format() or % formatting in odoo._ functions
+openeducat_exam/wizard/room_distribution.py:132: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+openeducat_exam/wizard/room_distribution.py:138: [W8161(prefer-env-translation)] Better using self.env._ More info at https://github.com/odoo/odoo/pull/174844
+
+------------------------------------------------------------------------------------------------------
+Your code has been rated at 9.13/10 (previous run: 10.00/10, -0.87) -- below fail-under threshold (10)
+
