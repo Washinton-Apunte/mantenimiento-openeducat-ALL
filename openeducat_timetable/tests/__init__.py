@@ -35,3 +35,4 @@ from . import test_faculty_session_count
 from . import test_onchange_batch_populate
 from . import test_wizard_generate_timetable
 from . import test_migration_backfill
+from . import test_timetable_report_values
