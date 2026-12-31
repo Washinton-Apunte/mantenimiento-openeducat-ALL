@@ -289,3 +289,40 @@ class TestAttendanceIntegration(TestAttendanceRobustCommon):
         self.assertEqual(len(values['absences']), 1)
         self.assertEqual(values['absences'][0]['remark'], 'Present')
         self.assertEqual(values['present_count'], 1)
+
+    def test_03_report_without_attendance_status(self):
+        Report = self.env[
+            'report.openeducat_attendance.student_attendance_report'
+        ]
+
+        reg = self.Register.create({
+            'name': 'Report Without Status',
+            'code': 'RWS',
+            'course_id': self.course.id,
+            'batch_id': self.batch.id
+        })
+
+        sheet = self.Sheet.create({
+            'register_id': reg.id,
+            'attendance_date': fields.Date.today()
+        })
+
+        self.Line.create({
+            'attendance_id': sheet.id,
+            'student_id': self.student.id,
+            'present': False,
+            'excused': False,
+            'absent': False,
+            'late': False
+        })
+
+        data = {
+            'student_id': self.student.id,
+            'from_date': fields.Date.today(),
+            'to_date': fields.Date.today()
+        }
+
+        values = Report._get_report_values(docids=[], data=data)
+
+        self.assertEqual(len(values['absences']), 1)
+        self.assertEqual(values['absences'][0]['remark'], '')
