@@ -22,6 +22,11 @@ import time
 
 from odoo import api, fields, models
 
+ATTENDANCE_PRESENT = 'Present'
+ATTENDANCE_EXCUSED = 'Excused'
+ATTENDANCE_ABSENT = 'Absent'
+ATTENDANCE_LATE = 'Late'
+
 
 class StudentAttendanceReport(models.AbstractModel):
     _name = "report.openeducat_attendance.student_attendance_report"
@@ -49,15 +54,16 @@ class StudentAttendanceReport(models.AbstractModel):
         absences = []
         for line in lines:
             absent_date = line.attendance_date or False
+            remark = ''
             # priority: present -> excused -> absent -> late
             if line.present:
-                remark = 'Present'
+                remark = ATTENDANCE_PRESENT
             elif line.excused:
-                remark = 'Excused'
+                remark = ATTENDANCE_EXCUSED
             elif line.absent:
-                remark = 'Absent'
+                remark = ATTENDANCE_ABSENT
             elif line.late:
-                remark = 'Late'
+                remark = ATTENDANCE_LATE
 
             absences.append({
                 'absent_date': absent_date,
@@ -88,10 +94,10 @@ class StudentAttendanceReport(models.AbstractModel):
                 else self.env['res.partner'].browse([]))
 
         # counts by remark
-        present_count = sum(1 for a in absences if a.get('remark') == 'Present')
-        excused_count = sum(1 for a in absences if a.get('remark') == 'Excused')
-        absent_count = sum(1 for a in absences if a.get('remark') == 'Absent')
-        late_count = sum(1 for a in absences if a.get('remark') == 'Late')
+        present_count = sum(1 for a in absences if a.get('remark') == ATTENDANCE_PRESENT)
+        excused_count = sum(1 for a in absences if a.get('remark') == ATTENDANCE_EXCUSED)
+        absent_count = sum(1 for a in absences if a.get('remark') == ATTENDANCE_ABSENT)
+        late_count = sum(1 for a in absences if a.get('remark') == ATTENDANCE_LATE)
 
         return {
             'doc_ids': docids,
